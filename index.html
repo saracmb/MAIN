@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara Bossaert</title>
+<link rel="icon" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:#ed7930;color:#13222c;font:700 16px "Work Sans",system-ui,sans-serif;display:flex;align-items:flex-end;gap:max(4vw,16px);padding:max(5vw,16px);overflow-x:clip}
+main{display:flex;flex-direction:column;gap:14px;flex:1 1 auto}
+img{display:block;flex:0 1 auto;height:100%;max-width:60%;object-fit:contain;object-position:right center;order:2;align-self:center;margin-right:calc(-1*max(5vw,16px))}
+@media(max-aspect-ratio:1/1){body{flex-direction:column;align-items:stretch}img{order:0;height:auto;max-width:100%;flex:1 1 0;min-height:0;object-position:right center}main{flex:none}}
+.n{display:inline-flex;align-items:center;gap:12px;color:#fff;font-size:clamp(18px,2.4vw,24px);letter-spacing:.04em;text-decoration:none;min-height:44px}
+.n::before{content:"";width:14px;height:14px;border-radius:50%;background:#d61f1f;flex:none}
+a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+footer{margin-top:clamp(24px,5vw,48px);color:#fff;font-size:15px;font-weight:400;opacity:.95}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<img src="logo.jpg" alt="Logo: scribbled hair and round glasses">
+<main>
+<a class="n" id="architecture" href="architecture.html">ARCHITECTURE</a>
+<a class="n" id="games" href="games.html">GAMES</a>
+<footer>Sara Bossaert · <a href="mailto:sb.arqui@gmail.com">sb.arqui@gmail.com</a></footer>
+</main>
+</body>
+</html>
